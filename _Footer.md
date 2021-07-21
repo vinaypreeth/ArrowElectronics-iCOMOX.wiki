@@ -9,4 +9,4 @@
 |iCOMOX	|[SRT-COMOX-SM](https://www.arrow.com/en/products/srt-icomox-kit/shiratech)|
 |SmartMesh Wireless USB Dongle|	[SRT-SMARTMESH-USB-DONGLE](https://www.arrow.com/en/products/srt-icomox-kit/shiratech)|
 
-<img src="https://github.com/vinaypreeth/sample/blob/main/Arrow_Shiratech_ADI_logos%20(1).jpg" height="150px" weight="200px;">
+<img src="https://github.com/vinaypreeth/sample/blob/main/Arrow_Shiratech_ADI_logos%20(2).jpg" height="150px" weight="200px">
