@@ -44,7 +44,7 @@ To connect with the USB cable, perform the following steps:
 
    > **Note**: After clicking the blue Connect button, the Monitor establishes communication with the iCOMOX. The Colored Status Indicator color changes, as described in the following table.
 
-    **The Colored Status Indicator Color Table – USB Connection**
+   **The Colored Status Indicator Color Table – USB Connection**
   |Status Indicator Color	|Significance|
 |:-----------------------------:|:--------------|
 |<img src="https://github.com/vinaypreeth/sample/blob/main/red.png" height="30px" align="">     |         Disconnected|
@@ -59,7 +59,7 @@ To connect with the USB cable, perform the following steps:
     * The iCOMOX green LED should repeatedly toggle on and off.
 
     <img src="https://github.com/vinaypreeth/sample/blob/main/Monitor_live_data_tab_USB.png" height="450" width="650" align="center">
-      <p><b>Figure: The Monitor Live Data tab</b></p>
+      <p align="center"><b>Figure: The Monitor Live Data tab</b></p>
 13. verify that live data is displayed, in accordance with the sensors selected in previous step.
 # Extending iCOMOX connectivity beyond USB.
 Depending on the type of product you have, click on the following link to proceed with further instructions to configure the connection.
