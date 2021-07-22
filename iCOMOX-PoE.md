@@ -7,10 +7,10 @@ Details of the product are below.
 ### Block Diagram
 <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_PoE_Block%20Diagram.png">
 
-#### Further Details
+### Further Details
 See the [ product brief](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables) for a summary of product features and benefits.
 
-#### Featured Products
+### Featured Products
 [Analog Devices ADuCM4050](https://www.arrow.com/en/products/search?cat=&q=ADuCM4050&r=true): Ultra low power ARM® Cortex®-M4F MCU with integrated power management
 
 [Analog Devices ADXL356](https://www.arrow.com/en/products/search?cat=&q=ADuCM4050&r=true): 3-axis accelerometer serves as a vibration sensor
