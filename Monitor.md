@@ -165,6 +165,6 @@ To install the iCOMOX Monitor, perform the following steps:
 
 1. Click Next. The Create Application Shortcuts window opens.
 
-  <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Monitor_Desktop_icon.png" height="35%" width="40%">
-  <p><b>Figure: Figure: iCOMOX Monitor Desktop icon</b></p>
+   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Monitor_Desktop_icon.png" height="35%" width="40%">
+   <p><b>Figure: Figure: iCOMOX Monitor Desktop icon</b></p>
 
