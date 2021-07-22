@@ -14,11 +14,11 @@ The iCOMOX SmartMesh IP kit (Figure below) comprises the following four componen
 
 * The iCOMOX Monitor SW (4) – Installed and run on a PC, provides a Graphical User Interface (GUI) for communicating with the iCOMOX.
 
- <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_DA_Kit.png" width="75%" height="50%">
+ <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_DA_Kit.png" width="100%" height="50%">
  <p align="center"><b>Figure: The iCOMOX DA Kit</b></p>
 
 ## Block Diagram
-<img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_SMIP_Block%20Diagram.png" width="75%" height="50%" >
+<img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_SMIP_Block%20Diagram.png" width="100%" height="50%" >
 
 ### Further Details
 See product brief for a summary of product features and benefits.
