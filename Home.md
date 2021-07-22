@@ -19,7 +19,7 @@ Click on the link the corresponds to your product.
 
 * [iCOMOX SmartMesh IP](https://github.com/vinaypreeth/ArrowElectronics-iCOMOX/wiki/iCOMOX-SmartMesh-IP)
 * [iCOMOX NB-IoT](https://github.com/vinaypreeth/ArrowElectronics-iCOMOX/wiki/iCOMOX-NB-IoT)
-*[ iCOMOX PoE](https://github.com/vinaypreeth/ArrowElectronics-iCOMOX/wiki/iCOMOX-PoE)
+* [ iCOMOX PoE](https://github.com/vinaypreeth/ArrowElectronics-iCOMOX/wiki/iCOMOX-PoE)
 * [SRT iCOMOX PoE SEC AI](https://github.com/vinaypreeth/ArrowElectronics-iCOMOX/wiki/SRT-ICOMOX-POE-SEC-AI)
 ## Reference documentation
  * [User Manual](https://help.smash.gg/en/articles/1987102-customizing-text-with-markdown)
