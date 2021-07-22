@@ -6,27 +6,27 @@ To install the iCOMOX Flash Programmer, perform the following steps:
 1. Download and run the latest version of the iCOMOX Flash Programmer from: https://www.shiratech-solutions.com/products/icomox/<br/>
  The iCOMOX Flash Programmer Setup Wizard open
  
-   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer.png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer.png" height="35%" width="50%">
    <p><b>Figure: iCOMOX Flash Programmer Installer</b></p>
 
 1. Click Next. The Setup Type window opens.
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer(setup%20type%20window%20opens).png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer(setup%20type%20window%20opens).png" height="35%" width="50%">
    <p><b>Figure: iCOMOX Flash Programmer Installer</b></p>
 
 1. Click Typical. The Select Installation Folder window opens.
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer(select%20installation%20folder).png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer(select%20installation%20folder).png" height="35%" width="60%">
    <p><b>Figure: iCOMOX Flash Programmer Installer</b></p>
 
 1. Browse to the installation path on your PC and click Next. The Begin Installation window opens.
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer(Browse%20to%20installation%20path).png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer(Browse%20to%20installation%20path).png" height="35%" width="60%">
    <p><b>Figure: iCOMOX Flash Programmer Installer</b></p>
 
 1. Click Install to begin installation. The License Terms window appears.
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer(click%20begin%20to%20installation).png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer(click%20begin%20to%20installation).png" height="35%" width="60%">
    <p><b>Figure: iCOMOX Flash Programmer Installer</b></p>
 
 1. When additional installations are required:<br/>
@@ -56,21 +56,21 @@ To program the Flash, perform the following steps:
 
    > **Note:** For more detailed instructions regarding the unmounting and opening of the iCOMOX, refer to page [Battery Replacement](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables).
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/Removing%20the%20iCOMOX%20Cover.png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/Removing%20the%20iCOMOX%20Cover.png" height="35%" width="60%">
    <p><b>Figure: Removing the iCOMOX Cover</b></p>
 
 1. Launch the iCOMOX Flash Programmer.
 
 1. Click the Browse button to select the .hex file to be programmed.
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer%20(1).png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer%20(1).png" height="35%" width="60%">
    <p><b>Figure:iCOMOX Flash Programmer</b></p>
 
    > **Note:** For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For installation instructions, refer to [Appendix](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables).
 
 1. Connect the iCOMOX SMIP to the PC using the USB-C cable and turn the iCOMOX SMIP on by sliding the slide switch on the iCOMOX SMIP in the direction of the LED (the direction opposing the USB-C cable).
  
-   <img src="https://github.com/vinaypreeth/sample/blob/main/Switching_the_iCOMOX_on.png" width="25%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/Switching_the_iCOMOX_on.png" width="35%">
    <p><b>Figure:Switching the iCOMOX on</b></p>
 
 1. Locate the BOOT and RESET buttons on the iCOMOX SMIP and perform the following sequence:<br/>
@@ -78,17 +78,17 @@ To program the Flash, perform the following steps:
    b. Release the RESET button.<br/>
    c. Release the BOOT button.<br/>
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/BOOT_and_RESET_Buttons.png" width="25%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/BOOT_and_RESET_Buttons.png" width="35%">
    <p><b>Figure:The BOOT and the RESET Buttons</b></p>
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/Serial_Port_drop-down_menu%20(1).png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/Serial_Port_drop-down_menu%20(1).png" height="35%" width="60%">
    <p><b>Figure:The Serial Port Drop-down menu</b></p>
 
 1. Select the suitable COM port (USB Serial Port) from the drop-down menu and click Start. Flashing should begin.
 
    > **Note:** You can launch the Device Manager prior to performing this step, to verify which COM port to choose in later steps.
    
-   <img src="https://github.com/vinaypreeth/sample/blob/main/Done-iCOMOX_Monitor%20(1).png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/Done-iCOMOX_Monitor%20(1).png" height="35%" width="60%">
    <p><b>Figure:“Done"</b></p>
 
 1. Verify that “Done” appears at the end of the status report, indicating that flashing was successful.
@@ -110,7 +110,7 @@ To program the Flash, perform the following steps:
 
 1. Click the Browse button to select the .hex file to be programmed.
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer%20(1).png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer%20(1).png" height="35%" width="60%">
    <p><b>Figure:iCOMOX Flash Programmer</b></p>
 
    > **Note:** For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For installation instructions, refer to [Appendix](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables).
@@ -121,17 +121,17 @@ To program the Flash, perform the following steps:
   C. Turn the iCOMOX on by sliding the slide switch on the iCOMOX in the direction opposing the USB-C cable.<br/>
   D. Release the Bootloader button.
   
-   <img src="https://github.com/vinaypreeth/sample/blob/main/Switching_iCOMOX_ON-NB-IoT_PoE.png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/Switching_iCOMOX_ON-NB-IoT_PoE.png" height="35%" width="60%">
    <p><b>Figure:Switching the iCOMOX on</b></p>
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/Serial_Port_drop-down_menu%20(1).png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/Serial_Port_drop-down_menu%20(1).png" height="35%" width="60%">
    <p><b>Figure: The Serial Port drop-down menu</b></p>
 
   Select the suitable COM port (USB Serial Port) from the drop-down menu and click Start. Flashing should begin.
 
    > **Note:** You can launch the Device Manager prior to performing this step, to verify which COM port to choose in later steps.
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/Serial_Port_drop-down_menu.png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/Serial_Port_drop-down_menu.png" height="35%" width="60%">
    <p><b>Figure: "Done"</b></p>
 
 1. verify that “Done” appears at the end of the status report, indicating that flashing was successful.
