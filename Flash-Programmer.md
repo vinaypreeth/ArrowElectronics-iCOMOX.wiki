@@ -6,12 +6,12 @@ To install the iCOMOX Flash Programmer, perform the following steps:
 1. Download and run the latest version of the iCOMOX Flash Programmer from: https://www.shiratech-solutions.com/products/icomox/<br/>
  The iCOMOX Flash Programmer Setup Wizard open
  
-   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer.png" height="35%" width="50%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer.png" height="35%" width="60%">
    <p><b>Figure: iCOMOX Flash Programmer Installer</b></p>
 
 1. Click Next. The Setup Type window opens.
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer(setup%20type%20window%20opens).png" height="35%" width="50%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer(setup%20type%20window%20opens).png" height="35%" width="60%">
    <p><b>Figure: iCOMOX Flash Programmer Installer</b></p>
 
 1. Click Typical. The Select Installation Folder window opens.
@@ -38,7 +38,7 @@ To install the iCOMOX Flash Programmer, perform the following steps:
   a. Select the ‘I agree to the license terms and conditions’ checkbox.<br/>
   b. Click Install. The Successfully Installed window appears.
 
-   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer(successfully%20window).png" height="20%" width="35%">
+   <img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX_Flash_Programmer_Installer(successfully%20window).png" height="35%" width="60%">
    <p><b>Figure: iCOMOX Flash Programmer Installer</b></p>
 1. Click Finish to complete the installation process.
 
