@@ -1,4 +1,4 @@
-#### **Where to buy**
+#### Where to buy
 
 |Board Name|	Part #|
 |----------|----------|
