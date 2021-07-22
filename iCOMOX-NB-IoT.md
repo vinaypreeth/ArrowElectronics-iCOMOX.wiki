@@ -33,5 +33,4 @@ See product brief for a summary of product features and benefits.
 * [Datasheet](https://www.markdownguide.org/cheat-sheet/)
 
 ## Next Steps
-* [Quick Start](https://github.com/vinaypreeth/sample/wiki/STM32MP1_Quick-Start/)
-
+* [Quick Start](https://github.com/vinaypreeth/ArrowElectronics-iCOMOX/wiki/Quick-Start)
