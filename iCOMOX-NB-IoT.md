@@ -22,8 +22,8 @@ See product brief for a summary of product features and benefits.
 [Bosch BMM150:](https://www.markdownguide.org/cheat-sheet/) 3-axis magnetic field sensor<br/>
 [Infineon IM69D130](https://www.markdownguide.org/cheat-sheet/): High-performance MEMS microphone
 
- <div align="center" ><img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX-NB-IoT_board_layout.png"
-<p><b>Figure: iCOMOX NB-IoT Board Layout</b></p></div>
+ <div align="center" ><img src="https://github.com/vinaypreeth/sample/blob/main/iCOMOX-NB-IoT_board_layout.png">
+  <p ><b>Figure: iCOMOX NB-IoT Board Layout</b></p></div>
 
 ## Reference documentation
 
